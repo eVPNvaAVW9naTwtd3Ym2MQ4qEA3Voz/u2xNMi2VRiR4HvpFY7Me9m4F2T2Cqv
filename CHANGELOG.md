@@ -2,9 +2,9 @@
 
 ## 4 декабря 2026 г. — Оферта 3.0, Политика 2.0
 
-Документы перенесены из Google Docs сюда. Предыдущие редакции:
-- [Оферта 2.0 от 26.04.2026](https://docs.google.com/document/d/1lkLPKWF3o7BsW1YQRGrXjGIemCY4Z6ob8Bqmz4WF3Q0);
-- [Политика 1.0 от 01.03.2026](https://docs.google.com/document/d/1I81Wlrk8SttGnDlGmLPFO23LJxuwncRLeKKDphlxd5g).
+Документы перенесены из Google Docs сюда. Предыдущие редакции сохранены в архиве без изменений:
+- [Оферта 2.0, действовала с 26.04.2026 по 03.12.2026](archive/offer-2.0.md);
+- [Политика 1.0, действовала с 01.03.2026 по 03.12.2026](archive/privacy-1.0.md).
 
 ### Оферта
 
